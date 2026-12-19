@@ -23,7 +23,6 @@ export function Splash({ ready }: { ready: boolean }) {
     <div className={`splash ${fading ? 'fade' : ''}`} role="status" aria-live="polite">
       <h1>Butterfly World</h1>
       <p>Loading the garden…</p>
-      <p className="credit-line">Created by Sharvesh from Sharkwebs</p>
     </div>
   );
 }

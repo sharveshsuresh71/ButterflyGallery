@@ -4,7 +4,7 @@ import { PALETTES, Palette } from './palettes';
 import { tracking, startTracking, stopTracking } from '../tracking/tracker';
 import { TrackedModel } from '../tracking/TrackedModel';
 
-/** Letterbloom: typed letters grow poppy stems that weave over and under the type. Created by Sharvesh. */
+/** Letterbloom: typed letters grow poppy stems that weave over and under the type. */
 
 type Vec = [number, number];
 
@@ -556,7 +556,6 @@ export function Letterbloom({ onExit }: { onExit: () => void }) {
 
       <div className="lb-top">
         <span>Letterbloom</span>
-        <span className="lb-credit">created by Sharvesh</span>
         <button onClick={() => setMode(mode === 'type' ? 'poster' : 'type')} style={{ borderColor: pal.type, color: pal.type }}>
           {mode === 'type' ? 'Poster' : 'Back to garden'}
         </button>

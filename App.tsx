@@ -187,7 +187,6 @@ export function App() {
         <AuthBar t={t} weather={weather} onLoad={(g) => { setT(g.t); setWeather(g.weather); }} />
       )}
 
-      <footer className="credit">Created by Sharvesh from Sharkwebs</footer>
     </div>
   );
 }
