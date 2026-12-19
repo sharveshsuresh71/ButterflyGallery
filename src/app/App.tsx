@@ -15,8 +15,6 @@ import { MusicPanel } from './MusicPanel';
 import { MeditationPanel } from './MeditationPanel';
 import { TouchControls } from '../controls/TouchControls';
 import { AvatarPanel } from './AvatarPanel';
-import { AuthBar } from '../auth/AuthBar';
-import { AUTH_ENABLED } from '../auth/clerkKey';
 import { Splash } from './Splash';
 import { Letterbloom } from '../letterbloom/Letterbloom';
 import { TrackedModel } from '../tracking/TrackedModel';
@@ -183,11 +181,6 @@ export function App() {
         </>
       )}
 
-      {AUTH_ENABLED && (
-        <AuthBar t={t} weather={weather} onLoad={(g) => { setT(g.t); setWeather(g.weather); }} />
-      )}
-
-      <footer className="credit">Created by Sharvesh from Sharkwebs</footer>
     </div>
   );
 }
