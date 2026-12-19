@@ -181,6 +181,10 @@ export function App() {
         </>
       )}
 
+      {AUTH_ENABLED && (
+        <AuthBar t={t} weather={weather} onLoad={(g) => { setT(g.t); setWeather(g.weather); }} />
+      )}
+
     </div>
   );
 }
