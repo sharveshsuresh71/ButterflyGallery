@@ -6,7 +6,7 @@
   "description": "Realistic interactive 3D butterfly and nature world",
   "scripts": {
     "dev": "vite",
-    "build": "node ./node_modules/typescript/bin/tsc --noEmit && vite build",
+    "build": "node ./node_modules/typescript/bin/tsc --noEmit && node ./node_modules/vite/bin/vite.js build",
     "preview": "vite preview",
     "test": "echo \"tests not yet configured (Phase 1 uses build verification)\" && exit 0"
   },
